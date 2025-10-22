@@ -81,7 +81,7 @@ A continuación, se pueden ver algunas vistas representativas del diseño inicia
 
 Para visualizar la experiencia completa del usuario, las interacciones y transiciones del flujo, accede al diseño completo en Figma:
 
-🔗 [Ver prototipo interactivo en Figma](https://www.figma.com/design/u18xk0eZLqir2iGF4KWSBa/Administrador-Web?node-id=0-1&t=kCsfbkzqmi6p947H-1)
+🔗 [Ver prototipo interactivo del Admin en Figma](https://www.figma.com/design/u18xk0eZLqir2iGF4KWSBa/Administrador-Web?node-id=0-1&t=kCsfbkzqmi6p947H-1)
 
 ---
 
