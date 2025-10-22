@@ -35,13 +35,5 @@
 [Backlog Punto Pymes Version 2.xlsx](https://github.com/user-attachments/files/22980736/Backlog.Punto.Pymes.Version.2.xlsx)
 
 
-# Maquetación
-## Prototipos baja fidelidad
 
-###App
-https://www.figma.com/design/jL9BWBj6b5HCjNcvSbjpyU/Untitled?node-id=0-1&t=wqov9ejS3BHSLa0n-1
-### Administrador
-https://www.figma.com/design/u18xk0eZLqir2iGF4KWSBa/Administrador-Web?node-id=0-1&p=f&t=PJ583IahR6Q7ssxO-0
-
-## Prototipos alta fidelidad
 
