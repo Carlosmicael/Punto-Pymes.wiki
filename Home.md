@@ -32,7 +32,7 @@ La aplicación ofrece un medio eficiente de **identificación mediante sensores 
 ---
 
 
-## 👥 Equipo Dev
+## 👥 Development Team
 
 <div align="center">
 
