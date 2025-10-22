@@ -65,16 +65,17 @@ La aplicación ofrece un medio eficiente de **identificación mediante sensores 
 > Explora cada sección del proyecto para conocer su funcionamiento y documentación técnica:
 
 - [Instalación y Configuración](./Instalación-y-Configuración)
-- [Diseño de Interfaz y Animaciones](./Diseño-UI)
-- [Módulo de Autenticación](./Autenticación)
+- [Planificación](https://github.com/Carlosmicael/Punto-Pymes/wiki/Planificaci%C3%B3n)
+- [Maquetación alta fidelidad](https://github.com/Carlosmicael/Punto-Pymes/wiki/Modelo-de-Alta-Fidelidad)
+- [Maquetación baja fidelidad](https://github.com/Carlosmicael/Punto-Pymes/wiki/Modelo-de-Baja-Fidelidad)
 - [Panel Administrativo Web](./Panel-Web)
 - [Contribuciones y Licencia](./Contribuciones)
 - [Registro de Cambios](./Changelog)
 
 ---
 
-📌 *Última actualización:* Octubre 2025  
-📱 *Proyecto desarrollado por Punto Pymes — Facultad de Ingeniería en Computación*
+ *Última actualización:* Octubre 2025  
+ *Proyecto desarrollado por Punto Pymes — Facultad de Ingeniería en Computación*
 
 
 
