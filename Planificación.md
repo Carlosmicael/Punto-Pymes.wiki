@@ -3,7 +3,32 @@
   <img src="https://github.com/user-attachments/assets/1098f5f1-d495-4c19-8d86-2ba23200cce8" alt="Imagen de WhatsApp 2025-10-17 a las 17 35 15_a970bbf9" />
 </div>
 
-# Sprint Backlog
+---
+
+# 1.Elección del Proyecto
+## Fecha: 15/10/2025
+Se seleccionó “Punto PYMES” como proyecto por parte de nuestro grupo, enfocado en brindar una solución digital para los empleados de MasterPC. El sistema incluye una aplicación móvil para los empleados y una plataforma web para el administrador.
+
+# 2.Creación del Repositorio
+## Fecha: 17/10/2025
+Se creó el repositorio principal en GitHub con estructura inicial de carpetas para frontend móvil (Flutter). Ademas en este repositorio se agrego un archivo README con información resumen sobre el proyecto y ademas una Wiki con toda la información tanto del proyecto, grupo de trabajo y planificación de manera mas detallada.
+
+# 3.Elaboración del Backlog en Excel
+## Fecha: 17/10/2025
+Se diseñó el backlog del proyecto en una hoja de cálculo Excel, detallando:
+
+* Épicas
+
+* Historias de usuario
+
+* Prioridades
+
+* Sprints
+
+* Criterios de aceptación
+
+
+## 3.1. Sprint Backlog Resumen:
 
 
 | Sprint   | ID HU | Historia de Usuario                                                                 | Criterios de Aceptación                                                                                      |
@@ -30,9 +55,26 @@
 |          | HU19  | Visualizar estadísticas del negocio para recursos humanos                             | Datos de empleados, asistencias, ausencias, quejas, reportes y desempeño mensual                            |
 
 
-# Backlog Completo
+## 3.2. Sprint Backlog Completo:
 
 [Backlog Punto Pymes Version 2.xlsx](https://github.com/user-attachments/files/22980736/Backlog.Punto.Pymes.Version.2.xlsx)
+
+
+# 4.Diseño de Prototipos en Figma
+## Fecha: 17/10/2025 - 24/10/2025
+* Se empezaron crearon los prototipos de baja fidelidad para validar la estructura y navegación de la app y la web. 
+* Posteriormente, se desarrollaron los prototipos de alta fidelidad con diseño visual completo, colores, tipografía y componentes interactivos.
+
+## Prototipos:
+Links
+
+# 5.Instalación de Herramientas (Flutter)
+## Fecha: 22/10/2025 
+Se instaló Flutter en las máquinas del equipo de desarrollo, junto con Android Studio, VS Code y emuladores necesarios. Se configuraron los entornos de desarrollo y se verificó la compatibilidad de versiones.
+
+# 6.Inicio de la Programación
+## Fecha: 25/10/2025 - 07/01/2026
+Se planea comenzar el desarrollo de la app móvil siguiendo lo que se definió en el backlog. Se aplica metodologías ágiles con sprints, revisiones de código y pruebas continuas.
 
 
 
