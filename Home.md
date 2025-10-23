@@ -44,7 +44,7 @@ La aplicación ofrece un medio eficiente de **identificación mediante sensores 
       <em>Backend & Base de Datos</em>
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/6266d39f-6b6d-44b6-b796-3614be4e631b" width="150px"><br>
+      <img src="https://github.com/user-attachments/assets/066bb45c-35eb-4b12-a49e-872a2dba3419" width="170px"><br>
       <strong>Byron Valdivieso</strong><br>
       <em>Backend & Frontend</em>
     </td>
