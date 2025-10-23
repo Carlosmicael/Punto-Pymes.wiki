@@ -5,19 +5,19 @@
 
 ---
 
-# 1.Elección del Proyecto
+# 1. Elección del Proyecto
 ## Fecha: 15/10/2025
 Se seleccionó “Punto PYMES” como proyecto por parte de nuestro grupo, enfocado en brindar una solución digital para los empleados de MasterPC. El sistema incluye una aplicación móvil para los empleados y una plataforma web para el administrador.
 
 ---
 
-# 2.Creación del Repositorio
+# 2. Creación del Repositorio
 ## Fecha: 17/10/2025
 Se creó el repositorio principal en GitHub con estructura inicial de carpetas para frontend móvil (Flutter). Ademas en este repositorio se agrego un archivo README con información resumen sobre el proyecto y ademas una Wiki con toda la información tanto del proyecto, grupo de trabajo y planificación de manera mas detallada.
 
 ---
 
-# 3.Elaboración del Backlog en Excel
+# 3. Elaboración del Backlog en Excel
 ## Fecha: 17/10/2025
 Se diseñó el backlog del proyecto en una hoja de cálculo Excel, detallando:
 
@@ -65,7 +65,7 @@ Se diseñó el backlog del proyecto en una hoja de cálculo Excel, detallando:
 
 ---
 
-# 4.Diseño de Prototipos en Figma
+# 4. Diseño de Prototipos en Figma
 ## Fecha: 17/10/2025 - 24/10/2025
 * Se empezaron crearon los prototipos de baja fidelidad para validar la estructura y navegación de la app y la web. 
 * Posteriormente, se desarrollaron los prototipos de alta fidelidad con diseño visual completo, colores, tipografía y componentes interactivos.
@@ -82,13 +82,13 @@ Se diseñó el backlog del proyecto en una hoja de cálculo Excel, detallando:
 
 ---
 
-# 5.Instalación de Herramientas (Flutter)
+# 5. Instalación de Herramientas (Flutter)
 ## Fecha: 22/10/2025 
 Se instaló Flutter en las máquinas del equipo de desarrollo, junto con Android Studio, VS Code y emuladores necesarios. Se configuraron los entornos de desarrollo y se verificó la compatibilidad de versiones.
 
 ---
 
-# 6.Inicio de la Programación
+# 6. Inicio de la Programación
 ## Fecha: 25/10/2025 - 07/01/2026
 Se planea comenzar el desarrollo de la app móvil siguiendo lo que se definió en el backlog. Se aplica metodologías ágiles con sprints, revisiones de código y pruebas continuas.
 
