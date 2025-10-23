@@ -94,7 +94,7 @@ Para visualizar la experiencia completa del usuario, las interacciones y transic
 - **Fase:** Alta Fidelidad (definición final del diseño visual).  
 - **Objetivo:** Representar la apariencia final de la aplicación y definir las interacciones reales antes del desarrollo.  
 - **Herramientas utilizadas:** Figma, Lottie, Lottiefiles.  
-- **Diseñadora responsable:** *Byron Valdivieso*.  
+- **Diseñador responsable:** *Byron Valdivieso*.  
 
 ---
 
