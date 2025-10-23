@@ -50,7 +50,7 @@ Puedes explorar la versión completa e interactiva del modelo de alta fidelidad 
 
 ---
 
-# Modelo de Alta Fidelidad Admin
+# Modelo de Alta Fidelidad Admin (Web)
 
 El **modelo de alta fidelidad** representa la versión final del diseño visual de la aplicación **AuthCompany**, desarrollada en **Figma**.  
 En esta etapa, se integraron todos los elementos de interfaz (UI), tipografía, colores, íconos y animaciones planificadas con **Lottie** para reflejar el producto casi terminado.
