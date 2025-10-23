@@ -37,7 +37,7 @@ Puedes explorar la versión completa e interactiva del modelo de alta fidelidad 
 
 ---
 
-## 📘 Notas del Diseño
+## Notas del Diseño
 
 - **Fase:** Alta Fidelidad (definición final del diseño visual).  
 - **Objetivo:** Representar la apariencia final de la aplicación y definir las interacciones reales antes del desarrollo.  
@@ -48,16 +48,18 @@ Puedes explorar la versión completa e interactiva del modelo de alta fidelidad 
 
 > *Este modelo servirá como base directa para la implementación visual en Flutter.*
 
-# Modelo de Baja Fidelidad Admin
+---
 
-El **modelo de baja fidelidad** permite visualizar la estructura base de la Administracion **AuthCompany** antes del desarrollo final.  
-Este modelo fue diseñado en **Figma**, asegurando una planificación clara de la experiencia del usuario (UX) y la disposición de los elementos visuales (UI).
+# Modelo de Alta Fidelidad Admin
+
+El **modelo de alta fidelidad** representa la versión final del diseño visual de la aplicación **AuthCompany**, desarrollada en **Figma**.  
+En esta etapa, se integraron todos los elementos de interfaz (UI), tipografía, colores, íconos y animaciones planificadas con **Lottie** para reflejar el producto casi terminado.
 
 ---
 
 ## Capturas del Prototipo
 
-A continuación, se pueden ver algunas vistas representativas del diseño iniciado:
+A continuación, se presentan algunas vistas representativas del modelo de alta fidelidad de la parte del administrador (Web):
 
 <div align="center">
 
@@ -65,13 +67,13 @@ A continuación, se pueden ver algunas vistas representativas del diseño inicia
 
 | **Pantalla** | **Descripción** |
 |---------------|----------------|
-|  <img width="500" alt="login" src="https://github.com/user-attachments/assets/aabba382-5cce-4551-81dc-b69ae22ccbee" /> | **Pantalla Login** — vista general del sistema donde el usuario puede logearse en el admin. |
-<img width="500" alt="principal" src="https://github.com/user-attachments/assets/344f0013-25a9-4a3b-a4ab-17eef4e73c7e" /> | **Pantalla principal** — vista general del sistema donde el usuario puede acceder a los módulos principales y observar estadísticas. |
-<img width="500" alt="mapa" src="https://github.com/user-attachments/assets/8cff5ee6-2b61-4e80-9dd3-bf883ddde2ec" /> | **Pantalla Mapa** — vista general del sistema donde el administrador puede visualizar la ubicación actual de los empleados. |
+|  <img width="500" alt="loggin" src="https://github.com/user-attachments/assets/c74d9600-5bff-4d76-bece-c5bd1930bc14" /> | **Pantalla Login** — vista general del sistema donde el administrador puede logearse. |
+<img width="500" alt="pprincipal" src="https://github.com/user-attachments/assets/5896972d-7f35-4bad-8d9d-f3d5fce11105" /> | **Pantalla principal** — vista general del sistema donde el administrador puede acceder al dashboard y observar estadísticas. |
+<img width="500" alt="mmapa" src="https://github.com/user-attachments/assets/80d59d2b-3ae0-4fe9-addc-7a30d9aea9fe" /> | **Pantalla Mapa** — vista general del sistema donde el administrador puede visualizar la ubicación de las sucursales y los empleados de las mismas. |
 </div>
 
 
-> *Las imágenes anteriores son un ejemplo del diseño real del Admin de Baja Fidelidad. Las versiones finales se encuentran disponibles en Figma.*
+> *Las imágenes anteriores son un ejemplo del diseño real del Admin de Alta Fidelidad. Las versiones finales se encuentran disponibles en Figma.*
 
 ---
 
@@ -79,7 +81,7 @@ A continuación, se pueden ver algunas vistas representativas del diseño inicia
 
 Para visualizar la experiencia completa del usuario, las interacciones y transiciones del flujo, accede al diseño completo en Figma:
 
-🔗 [Ver prototipo interactivo del Admin en Figma](https://www.figma.com/design/u18xk0eZLqir2iGF4KWSBa/Administrador-Web?node-id=0-1&t=kCsfbkzqmi6p947H-1)
+🔗 [Ver prototipo interactivo del Administrador en Figma](https://www.figma.com/design/u18xk0eZLqir2iGF4KWSBa/Administrador-Web?node-id=0-1&t=kCsfbkzqmi6p947H-1)
 
 ---
 
@@ -87,12 +89,12 @@ Para visualizar la experiencia completa del usuario, las interacciones y transic
 
 
 
-## Notas del Diseño
+## Notas del Diseño  
 
-- **Fase:** Baja fidelidad (estructura, layout y jerarquía visual).  
-- **Objetivo:** Definir la navegación principal y los componentes base antes del diseño de alta fidelidad.  
-- **Herramientas utilizadas:** Figma.
-- **Diseñadora responsable:** *Gabriela Riofrío*.  
+- **Fase:** Alta Fidelidad (definición final del diseño visual).  
+- **Objetivo:** Representar la apariencia final de la aplicación y definir las interacciones reales antes del desarrollo.  
+- **Herramientas utilizadas:** Figma, Lottie, Lottiefiles.  
+- **Diseñadora responsable:** *Byron Valdivieso*.  
 
 ---
 
