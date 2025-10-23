@@ -9,9 +9,13 @@
 ## Fecha: 15/10/2025
 Se seleccionó “Punto PYMES” como proyecto por parte de nuestro grupo, enfocado en brindar una solución digital para los empleados de MasterPC. El sistema incluye una aplicación móvil para los empleados y una plataforma web para el administrador.
 
+---
+
 # 2.Creación del Repositorio
 ## Fecha: 17/10/2025
 Se creó el repositorio principal en GitHub con estructura inicial de carpetas para frontend móvil (Flutter). Ademas en este repositorio se agrego un archivo README con información resumen sobre el proyecto y ademas una Wiki con toda la información tanto del proyecto, grupo de trabajo y planificación de manera mas detallada.
+
+---
 
 # 3.Elaboración del Backlog en Excel
 ## Fecha: 17/10/2025
@@ -59,6 +63,7 @@ Se diseñó el backlog del proyecto en una hoja de cálculo Excel, detallando:
 
 [Backlog Punto Pymes Version 2.xlsx](https://github.com/user-attachments/files/22980736/Backlog.Punto.Pymes.Version.2.xlsx)
 
+---
 
 # 4.Diseño de Prototipos en Figma
 ## Fecha: 17/10/2025 - 24/10/2025
@@ -66,11 +71,22 @@ Se diseñó el backlog del proyecto en una hoja de cálculo Excel, detallando:
 * Posteriormente, se desarrollaron los prototipos de alta fidelidad con diseño visual completo, colores, tipografía y componentes interactivos.
 
 ## Prototipos:
-Links
+### Modelo de baja Fidelidad (Figma)
+
+### [**AuthCompany and Administrador**](https://github.com/Carlosmicael/Punto-Pymes/wiki/Modelo-de-Baja-Fidelidad)
+
+
+### Modelo de Alta Fidelidad (Figma)
+
+### [**AuthCompany and Administrador**](https://github.com/Carlosmicael/Punto-Pymes/wiki/Modelo-de-Alta-Fidelidad)
+
+---
 
 # 5.Instalación de Herramientas (Flutter)
 ## Fecha: 22/10/2025 
 Se instaló Flutter en las máquinas del equipo de desarrollo, junto con Android Studio, VS Code y emuladores necesarios. Se configuraron los entornos de desarrollo y se verificó la compatibilidad de versiones.
+
+---
 
 # 6.Inicio de la Programación
 ## Fecha: 25/10/2025 - 07/01/2026
