@@ -70,7 +70,7 @@ Se diseñó el backlog del proyecto en una hoja de cálculo Excel, detallando:
 * Se empezaron crearon los prototipos de baja fidelidad para validar la estructura y navegación de la app y la web. 
 * Posteriormente, se desarrollaron los prototipos de alta fidelidad con diseño visual completo, colores, tipografía y componentes interactivos.
 
-## Prototipos:
+## 4.1. Prototipos:
 ### Modelo de baja Fidelidad (Figma)
 
 ### [**AuthCompany and Administrador**](https://github.com/Carlosmicael/Punto-Pymes/wiki/Modelo-de-Baja-Fidelidad)
