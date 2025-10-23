@@ -94,7 +94,7 @@ Para visualizar la experiencia completa del usuario, las interacciones y transic
 - **Fase:** Baja fidelidad (estructura, layout y jerarquía visual).  
 - **Objetivo:** Definir la navegación principal y los componentes base antes del diseño de alta fidelidad.  
 - **Herramientas utilizadas:** Figma.
-- **Diseñadora responsable:** *Gabriela Riofrío*.  
+- **Diseñador responsable:** *Byron Valdivieso*.  
 
 ---
 
