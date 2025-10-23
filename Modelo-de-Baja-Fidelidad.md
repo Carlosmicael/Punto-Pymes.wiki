@@ -67,9 +67,9 @@ A continuación, se pueden ver algunas vistas representativas del diseño inicia
 
 | **Pantalla** | **Descripción** |
 |---------------|----------------|
-|  <img width="450" alt="login" src="https://github.com/user-attachments/assets/aabba382-5cce-4551-81dc-b69ae22ccbee" /> | **Pantalla Login** — vista general del sistema donde el usuario puede logearse en el admin. |
-<img width="450" alt="principal" src="https://github.com/user-attachments/assets/344f0013-25a9-4a3b-a4ab-17eef4e73c7e" /> | **Pantalla principal** — vista general del sistema donde el usuario puede acceder a los módulos principales y observar estadísticas. |
-<img width="450" alt="mapa" src="https://github.com/user-attachments/assets/8cff5ee6-2b61-4e80-9dd3-bf883ddde2ec" /> | **Pantalla Mapa** — vista general del sistema donde el administrador puede visualizar la ubicación actual de los empleados. |
+|  <img width="500" alt="login" src="https://github.com/user-attachments/assets/aabba382-5cce-4551-81dc-b69ae22ccbee" /> | **Pantalla Login** — vista general del sistema donde el usuario puede logearse en el admin. |
+<img width="500" alt="principal" src="https://github.com/user-attachments/assets/344f0013-25a9-4a3b-a4ab-17eef4e73c7e" /> | **Pantalla principal** — vista general del sistema donde el usuario puede acceder a los módulos principales y observar estadísticas. |
+<img width="500" alt="mapa" src="https://github.com/user-attachments/assets/8cff5ee6-2b61-4e80-9dd3-bf883ddde2ec" /> | **Pantalla Mapa** — vista general del sistema donde el administrador puede visualizar la ubicación actual de los empleados. |
 </div>
 
 
