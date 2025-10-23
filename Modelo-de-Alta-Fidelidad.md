@@ -81,7 +81,7 @@ A continuación, se presentan algunas vistas representativas del modelo de alta 
 
 Para visualizar la experiencia completa del usuario, las interacciones y transiciones del flujo, accede al diseño completo en Figma:
 
-🔗 [Ver prototipo interactivo del Administrador en Figma](https://www.figma.com/design/u18xk0eZLqir2iGF4KWSBa/Administrador-Web?node-id=0-1&t=kCsfbkzqmi6p947H-1)
+🔗 [Ver prototipo interactivo del Administrador en Figma](https://www.figma.com/design/E2fvPVhdAPBph2HOlHmMsy/Administrador-Web-Alta?node-id=0-1&p=f&t=IS2mEQYDzHUQLqSC-0)
 
 ---
 
