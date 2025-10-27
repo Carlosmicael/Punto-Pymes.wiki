@@ -21,9 +21,9 @@ A continuación, se presentan algunas vistas representativas del modelo de alta 
 
 | **Pantalla** | **Descripción** |
 |---------------|----------------|
-| <img width="230" alt="Login Screen" src="https://github.com/user-attachments/assets/cf87a16b-8435-4835-a27a-f38bc06c860f" /> | **Pantalla de inicio de sesión (Alta Fidelidad)** — diseño final con integración visual de colores, fuentes y animaciones Lottie para una experiencia atractiva. |
-| <img width="230" alt="attendance record" src="https://github.com/user-attachments/assets/f6d1ba98-69de-4342-8995-66fed52ceff6" /> | **Pantalla de registro de Asistencias (Alta Fidelidad)** — estructura final del inicio del registro de asistencias. |
-| <img width="230" alt="Home Screen" src="https://github.com/user-attachments/assets/a4004ac9-af60-4c5c-a857-f2ef24ded8ff" /> | **Pantalla del Home de inicio** — diseño con integración del inicio del app. |
+| <img width="230" alt="Login Screen" src="https://github.com/user-attachments/assets/1fc786b3-6774-418d-bf7e-0dcf3ae0920f" /> | **Pantalla de inicio de sesión (Alta Fidelidad)** — diseño final con integración visual de colores, fuentes y animaciones Lottie para una experiencia atractiva. |
+| <img width="230" alt="attendance record" src="https://github.com/user-attachments/assets/79af74d3-3b6b-4c37-86b0-a09d1731751a" /> | **Pantalla de registro de Asistencias (Alta Fidelidad)** — estructura final del inicio del registro de asistencias. |
+| <img width="230" alt="Home Screen" src="https://github.com/user-attachments/assets/89ead3e7-c2ac-4c45-a092-0ec3cff6bb0b" /> | **Pantalla del Home de inicio** — diseño con integración del inicio del app. |
 
 </div>
 
@@ -67,11 +67,10 @@ A continuación, se presentan algunas vistas representativas del modelo de alta 
 
 | **Pantalla** | **Descripción** |
 |---------------|----------------|
-|  <img width="500" alt="loggin" src="https://github.com/user-attachments/assets/c74d9600-5bff-4d76-bece-c5bd1930bc14" /> | **Pantalla Login** — vista general del sistema donde el administrador puede logearse. |
-<img width="500" alt="pprincipal" src="https://github.com/user-attachments/assets/5896972d-7f35-4bad-8d9d-f3d5fce11105" /> | **Pantalla principal** — vista general del sistema donde el administrador puede acceder al dashboard y observar estadísticas. |
-<img width="500" alt="mmapa" src="https://github.com/user-attachments/assets/80d59d2b-3ae0-4fe9-addc-7a30d9aea9fe" /> | **Pantalla Mapa** — vista general del sistema donde el administrador puede visualizar la ubicación de las sucursales y los empleados de las mismas. |
+|  <img width="500" alt="loggin" src="https://github.com/user-attachments/assets/6c04d808-3b01-410f-8ec5-b2d5aa51145e" /> | **Pantalla Login** — vista general del sistema donde el administrador puede logearse. |
+<img width="500" alt="pprincipal" src="https://github.com/user-attachments/assets/6408a759-2e21-4423-bbdf-048a7f4aba22" /> | **Pantalla principal** — vista general del sistema donde el administrador puede acceder al dashboard y observar estadísticas. |
+<img width="500" alt="mmapa" src="https://github.com/user-attachments/assets/17dc6b0d-3c0e-488f-9866-18006f028887" /> | **Pantalla Mapa** — vista general del sistema donde el administrador puede visualizar la ubicación de las sucursales y los empleados de las mismas. |
 </div>
-
 
 > *Las imágenes anteriores son un ejemplo del diseño real del Admin de Alta Fidelidad. Las versiones finales se encuentran disponibles en Figma.*
 
