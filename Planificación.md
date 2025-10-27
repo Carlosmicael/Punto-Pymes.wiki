@@ -35,29 +35,30 @@ Se diseñó el backlog del proyecto en una hoja de cálculo Excel, detallando:
 ## 3.1. Sprint Backlog Resumen:
 
 
-| Sprint   | ID HU | Historia de Usuario                                                                 | Criterios de Aceptación                                                                                      |
-|----------|-------|--------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
-| 1 | HU01  | Mostrar pantalla de bienvenida (splash) al iniciar la app                            | Se visualiza durante 10 segundos mientras carga la aplicación                                                |
-|          | HU02  | Permitir registro seguro de empleados                                                | Formulario con campos obligatorios, validación de correo y contraseña, mensaje de confirmación              |
-|          | HU03  | Habilitar inicio de sesión con autenticación segura                                  | Validación de credenciales, acceso mediante token o sesión, redirección al dashboard                        |
-|          | HU04  | Visualizar panel principal con accesos rápidos                                       | Acceso rápido a asistencias, perfil, notificaciones y sucursal; interfaz clara y actualizada                |
-| 2 | HU05  | Registrar asistencia manual en caso de fallos técnicos                               | Formulario simple, validación de ubicación, confirmación del registro                                       |
-|          | HU06  | Registrar asistencia automáticamente mediante sensor                                  | El dispositivo registra asistencia al detectar proximidad con el sensor                                     |
-|          | HU07  | Registrar asistencia mediante captura fotográfica                                     | Captura de imagen, validación de ubicación, confirmación del registro                                       |
-|          | HU11  | Configurar rango de detección del sensor desde el panel administrativo               | Ajuste de parámetros del sensor, confirmación de cambios                                                     |
-|          | HU17  | Cambiar sucursal asignada a un empleado desde el panel administrativo                | Validación del cambio, confirmación y registro en historial                                                  |
-| 3 | HU04  | Consultar historial de asistencias por fecha                                          | Visualización por fecha, opción de exportar en PDF                                                           |
-|          | HU08  | Ver y editar perfil del empleado                                                      | Edición de datos personales y laborales, validación de cambios, confirmación                                |
-|          | HU09  | Recibir alertas sobre asistencias y novedades                                         | Notificaciones en la app (opcional por correo), historial de alertas                                        |
-|          | HU10  | Ver sucursales disponibles en Loja mediante mapa interactivo                          | Visualización geográfica, detalles de cada sucursal                                                          |
-|          | HU13  | Consultar registros completos de empleados                                            | Filtros por fecha y sucursal, exportación en PDF                                                             |
-|          | HU14  | Enviar y recibir alertas entre administrador y empleados                              | Comunicación bidireccional, historial de mensajes                                                            |
-| 4 | HU12  | Monitorear en tiempo real la actividad de los empleados                               | Panel de monitoreo con actualización automática                                                              |
-|          | HU15  | Ver listado completo de asistencias de todos los empleados                            | Filtros por fecha/sucursal, exportación en PDF o Excel                                                       |
-|          | HU16  | Marcar sucursales locales en Loja desde el panel administrativo                       | Mapa interactivo, detalles de cada sucursal                                                                  |
-| 5 | HU18  | Compartir registros con otros responsables administrativos                            | Confirmación de envío, historial de registros compartidos                                                    |
-|          | HU19  | Visualizar estadísticas del negocio para recursos humanos                             | Datos de empleados, asistencias, ausencias, quejas, reportes y desempeño mensual                            |
-
+| Sprint | ID HU | Historia de Usuario | Criterios de Aceptación |
+|---------|--------|---------------------|--------------------------|
+| **1** | **HU01** | Mostrar pantalla de bienvenida (splash) al iniciar la app | Se visualiza durante 10 segundos mientras carga la aplicación. |
+|         | **HU02** | Permitir registro seguro de empleados | Formulario con campos obligatorios, validación de correo y contraseña, mensaje de confirmación. Campo obligatorio para seleccionar la compañía; al hacerlo, la ubicación de la sucursal se asigna automática o manualmente. |
+|         | **HU03** | Habilitar inicio de sesión con autenticación segura | Validación de credenciales, acceso mediante token o sesión, redirección al dashboard. |
+|         | **HU04** | Visualizar panel principal con accesos rápidos a funciones | Acceso rápido a asistencias, perfil, notificaciones y sucursal; interfaz clara y actualizada. |
+| **2** | **HU06** | Registrar asistencia manual en caso de fallos técnicos | Formulario simple, validación de ubicación y confirmación del registro. |
+|         | **HU07** | Registrar asistencia mediante sensor | El dispositivo móvil activa el sensor solo cuando el empleado ingresa al apartado de registro dentro de la app, estando en la sucursal; al estar dentro del rango del sensor, se registra la asistencia. |
+|         | **HU08** | Registrar asistencia mediante captura fotográfica | Captura de imagen, validación de ubicación y confirmación del registro. |
+|         | **HU13** | Configurar rango de detección del sensor desde el panel administrativo | Ajuste de parámetros del sensor y confirmación de cambios. |
+|         | **HU19** | Cambiar sucursal asignada a un empleado desde el panel administrativo | Validación del cambio, confirmación y registro en el historial. |
+| **3** | **HU05** | Consultar historial de asistencias por fecha | Visualización por fecha, opción de exportar en PDF. |
+|         | **HU09** | Visualizar los horarios asignados | Pantalla con calendario interactivo donde, al seleccionar un día, se muestran los horarios asignados. |
+|         | **HU10** | Ver y editar perfil del empleado | Edición de datos personales y laborales, validación de cambios y confirmación. |
+|         | **HU11** | Recibir alertas sobre asistencias, cambios o novedades | Notificaciones en la app (opcional por correo) e historial de alertas. |
+|         | **HU12** | Ver sucursales disponibles en Loja mediante mapa interactivo | Visualización geográfica con detalles de cada sucursal. |
+|         | **HU15** | Ver registros completos de empleados desde el panel administrativo | Filtros por fecha o sucursal, exportación en PDF. |
+|         | **HU16** | Enviar y recibir alertas entre administrador y empleados | Comunicación bidireccional con historial de mensajes. |
+| **4** | **HU14** | Monitorear en tiempo real la actividad de los empleados | Panel de monitoreo con actualización automática. |
+|         | **HU17** | Ver listado completo de asistencias de todos los empleados | Filtros por fecha/sucursal, exportación en PDF o Excel. |
+|         | **HU18** | Marcar sucursales locales en Loja desde el panel administrativo | Mapa interactivo con detalles de cada sucursal. |
+| **5** | **HU20** | Compartir registros con otros responsables administrativos | Confirmación de envío e historial de registros compartidos. |
+|         | **HU21** | Visualizar estadísticas del negocio para recursos humanos | Información sobre empleados, asistencias, ausencias, quejas, reportes y desempeño mensual. |
+                         |
 
 ## 3.2. Sprint Backlog Completo:
 
