@@ -62,7 +62,7 @@ Se diseñó el backlog del proyecto en una hoja de cálculo Excel, detallando:
 
 ## 3.2. Sprint Backlog Completo:
 
-[Backlog Punto Pymes Version 2.xlsx](https://github.com/user-attachments/files/22980736/Backlog.Punto.Pymes.Version.2.xlsx)
+[Backlog Punto Pymes Version.3.xlsx](https://github.com/user-attachments/files/23169299/Backlog.Punto.Pymes.Version.3.xlsx)
 
 ---
 
