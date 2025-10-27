@@ -58,7 +58,7 @@ Se diseñó el backlog del proyecto en una hoja de cálculo Excel, detallando:
 |         | **HU18** | Marcar sucursales locales en Loja desde el panel administrativo | Mapa interactivo con detalles de cada sucursal. |
 | **5** | **HU20** | Compartir registros con otros responsables administrativos | Confirmación de envío e historial de registros compartidos. |
 |         | **HU21** | Visualizar estadísticas del negocio para recursos humanos | Información sobre empleados, asistencias, ausencias, quejas, reportes y desempeño mensual. |
-                         |
+                      
 
 ## 3.2. Sprint Backlog Completo:
 
