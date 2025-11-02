@@ -21,7 +21,7 @@ A continuación, se presentan algunas vistas representativas del modelo de alta 
 
 | **Pantalla** | **Descripción** |
 |---------------|----------------|
-| <img width="230" alt="Login Screen" src="https://github.com/user-attachments/assets/1fc786b3-6774-418d-bf7e-0dcf3ae0920f" /> | **Pantalla de inicio de sesión (Alta Fidelidad)** — diseño final con integración visual de colores, fuentes y animaciones Lottie para una experiencia atractiva. |
+| <img width="230" alt="Login Screen" src=""https://github.com/user-attachments/assets/61b8c5bc-103d-4ee4-bb53-f5664b0ec0dd" /> | **Pantalla de inicio de sesión (Alta Fidelidad)** — diseño final con integración visual de colores, fuentes y animaciones Lottie para una experiencia atractiva. |
 | <img width="230" alt="attendance record" src="https://github.com/user-attachments/assets/79af74d3-3b6b-4c37-86b0-a09d1731751a" /> | **Pantalla de registro de Asistencias (Alta Fidelidad)** — estructura final del inicio del registro de asistencias. |
 | <img width="230" alt="Home Screen" src="https://github.com/user-attachments/assets/89ead3e7-c2ac-4c45-a092-0ec3cff6bb0b" /> | **Pantalla del Home de inicio** — diseño con integración del inicio del app. |
 
