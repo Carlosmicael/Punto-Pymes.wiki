@@ -18,13 +18,11 @@ A continuación, se presentan algunas vistas representativas del modelo de alta 
 
 <div align="center">
 
-
 | **Pantalla** | **Descripción** |
-|---------------|----------------|
-
-<img width="230" alt="Captura de pantalla 2025-11-02 184635" src="https://github.com/user-attachments/assets/2fa67fa8-8c8f-4d1f-b6dd-5859748f392e" /> | **Pantalla de inicio de sesión (Alta Fidelidad)** — diseño final con integración visual de colores, fuentes y animaciones Lottie para una experiencia atractiva. |
-| <img width="230" alt="attendance record" src="https://github.com/user-attachments/assets/79af74d3-3b6b-4c37-86b0-a09d1731751a" /> | **Pantalla de registro de Asistencias (Alta Fidelidad)** — estructura final del inicio del registro de asistencias. |
-| <img width="230" alt="Home Screen" src="https://github.com/user-attachments/assets/89ead3e7-c2ac-4c45-a092-0ec3cff6bb0b" /> | **Pantalla del Home de inicio** — diseño con integración del inicio del app. |
+|--------------|----------------|
+| <img width="230" alt="Pantalla de inicio de sesión" src="https://github.com/user-attachments/assets/2fa67fa8-8c8f-4d1f-b6dd-5859748f392e" /> | **Pantalla de inicio de sesión (Alta Fidelidad)** — Diseño final con integración visual de colores, fuentes y animaciones Lottie para una experiencia atractiva. |
+| <img width="230" alt="Registro de Asistencias" src="https://github.com/user-attachments/assets/79af74d3-3b6b-4c37-86b0-a09d1731751a" /> | **Pantalla de registro de Asistencias (Alta Fidelidad)** — Estructura final del inicio del registro de asistencias. |
+| <img width="230" alt="Home Screen" src="https://github.com/user-attachments/assets/89ead3e7-c2ac-4c45-a092-0ec3cff6bb0b" /> | **Pantalla del Home de inicio** — Diseño con integración del inicio de la app. |
 
 </div>
 
